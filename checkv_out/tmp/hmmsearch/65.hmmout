@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_89         -          2029527005@ACOFG987_contig20465@ACOFGT_2453740 -            0.00013   16.2   5.8   0.00013   16.2   5.8   1.6   1   1   1   2   2   2   1 # 52836 # 52976 # 1 # partial=00
+phage_raw_63         -          2061766007@rumenHiSeq_NODE_1753461_len_174290_cov_3_339721@_HiSeq_17899520 -            8.2e-11   35.9   3.4   8.7e-11   35.8   3.4   1.0   1   0   0   1   1   1   1 # 32998 # 33216 # -1 # partial=00
+phage_raw_21         -          2061766007@rumenHiSeq_NODE_4198001_len_149846_cov_0_800402@_HiSeq_22779570 -            3.3e-74  241.4  16.7   3.7e-74  241.2  16.7   1.0   1   0   0   1   1   1   1 # 8239 # 8637 # -1 # partial=00
+phage_raw_15         -          2061766007_rumenHiSeq_NODE_2742690_len_143829_cov_2_603084_HiSeq_25657030_2065225709 -            8.2e-07   22.6   6.8   9.5e-07   22.4   6.8   1.3   1   1   0   1   1   1   1 # 5390 # 5824 # -1 # partial=00
+phage_raw_47         -          2124908028@beta3_all_NODE_1165_len_67461_cov_13_599798@beta3_all_00338630 -            0.00018   15.2   0.0    0.0014   12.2   0.0   2.0   2   0   0   2   2   2   1 # 22059 # 22652 # -1 # partial=00
+phage_raw_69         -          3300000035@HCE12Call500_c0157833@HCE12Call500_015783312 -             0.0011   12.7   0.3     0.009    9.7   0.0   2.1   2   0   0   2   2   2   1 # 35666 # 36076 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/65.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/65.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/65.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:36:04 2026
+# [ok]

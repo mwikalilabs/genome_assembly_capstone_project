@@ -1,0 +1,35 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_198        -          K06077               -            0.00047   14.0   0.0   0.00062   13.6   0.0   1.2   1   0   0   1   1   1   1 # 132204 # 132515 # 1 # partial=00
+phage_raw_175        -          K06142               -              0.005   10.4   7.6    0.0049   10.4   7.6   1.0   1   0   0   1   1   1   1 # 122993 # 123109 # 1 # partial=00
+phage_raw_45         -          K06194               -            8.9e-08   25.8   0.1   8.9e-08   25.8   0.1   1.0   1   0   0   1   1   1   1 # 21308 # 21481 # -1 # partial=00
+phage_raw_101        -          K06194               -            0.00069   13.0   0.0   0.00069   13.0   0.0   1.2   1   0   0   1   1   1   1 # 66731 # 67435 # 1 # partial=00
+phage_raw_35         -          K06200               -            0.00031   12.9   0.2   0.00033   12.8   0.2   1.0   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_50         -          K06217               -            2.2e-24   80.3   0.0     1e-23   78.1   0.0   1.7   1   1   0   1   1   1   1 # 23834 # 24574 # -1 # partial=00
+phage_raw_45         -          K06306               -            7.1e-08   25.2   0.1   7.5e-08   25.2   0.1   1.0   1   0   0   1   1   1   1 # 21308 # 21481 # -1 # partial=00
+phage_raw_45         -          K06370               -            1.1e-07   25.8   0.3   1.4e-07   25.5   0.3   1.0   1   0   0   1   1   1   1 # 21308 # 21481 # -1 # partial=00
+phage_raw_101        -          K06417               -            0.00042   13.2   0.0   0.00067   12.5   0.0   1.3   1   0   0   1   1   1   1 # 66731 # 67435 # 1 # partial=00
+phage_raw_35         -          K06556               -            3.4e-07   23.5   0.5   3.7e-07   23.4   0.5   1.0   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_74         -          K06556               -            0.00039   13.5   0.6    0.0006   12.9   0.6   1.3   1   0   0   1   1   1   1 # 39400 # 40602 # 1 # partial=00
+phage_raw_35         -          K06902               -            7.8e-05   15.0   0.1   7.8e-05   15.0   0.1   1.0   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_78         -          K06904               -            7.7e-08   26.0   0.0     8e-08   25.9   0.0   1.1   1   0   0   1   1   1   1 # 43306 # 44079 # 1 # partial=00
+phage_raw_135        -          K06915               -            0.00018   14.0   0.1   0.00022   13.7   0.1   1.1   1   0   0   1   1   1   1 # 103125 # 104381 # 1 # partial=00
+phage_raw_173        -          K06933               -              0.017    8.8   4.7     0.024    8.3   4.7   1.6   1   1   0   1   1   1   0 # 122385 # 122678 # 1 # partial=00
+phage_raw_114        -          K06953               -            3.1e-09   30.2   0.0   5.2e-09   29.5   0.0   1.4   1   0   0   1   1   1   1 # 84980 # 86008 # 1 # partial=00
+phage_raw_180        -          K06953               -            3.5e-06   20.2   0.5   7.4e-06   19.1   0.5   1.6   1   1   0   1   1   1   1 # 124388 # 124915 # 1 # partial=00
+phage_raw_22         -          K06953               -            1.2e-05   18.5   0.1     2e-05   17.8   0.1   1.3   1   0   0   1   1   1   1 # 8634 # 9341 # -1 # partial=00
+phage_raw_174        -          K07027               -             0.0042   10.3   6.3    0.0047   10.1   6.3   1.0   1   0   0   1   1   1   1 # 122695 # 122982 # 1 # partial=00
+phage_raw_183        -          K07027               -              0.055    6.6   8.0     0.057    6.5   8.0   1.0   1   0   0   1   1   1   0 # 125499 # 125678 # 1 # partial=00
+phage_raw_17         -          K07027               -               0.23    4.6   8.7      0.29    4.2   8.7   1.0   1   0   0   1   1   1   0 # 6263 # 6745 # -1 # partial=00
+phage_raw_135        -          K07028               -             0.0003   13.4   0.0   0.00045   12.8   0.0   1.2   1   0   0   1   1   1   1 # 103125 # 104381 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/29.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/29.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/29.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:35:53 2026
+# [ok]

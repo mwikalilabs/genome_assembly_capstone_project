@@ -1,0 +1,1 @@
+Command line: foldseek convertalis phold/foldseek_db/phold /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/all_phold_structures phold/result_db/result_db phold/foldseek_results.tsv --format-output query,target,bits,fident,evalue,qstart,qend,qlen,tstart,tend,tlen --threads 4

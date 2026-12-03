@@ -1,0 +1,38 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_116        -          Pfam-B_1324          PB001324        0.14    3.3  34.4      0.18    3.0  34.4   1.2   1   0   0   1   1   1   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_79         -          Pfam-B_1324          PB001324         6.6   -2.3  44.8       7.4   -2.4  44.8   1.0   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_79         -          Pfam-B_1382          PB001382         7.7   -1.2  47.4        10   -1.5  47.4   1.1   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_116        -          Pfam-B_1532          PB001532        0.05    6.0  34.7     0.061    5.7  34.7   1.2   1   0   0   1   1   1   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_79         -          Pfam-B_1532          PB001532         9.4   -1.5  45.8        12   -1.8  45.8   1.1   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_79         -          Pfam-B_1643          PB001643         8.5   -1.3  28.7        13   -2.0  28.7   1.3   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_79         -          Pfam-B_1660          PB001660         9.3   -0.2  31.5        17   -1.0  31.3   1.5   1   1   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_116        -          Pfam-B_1730          PB001730        0.35    3.3  19.9      0.52    2.7  19.9   1.3   1   0   0   1   1   1   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_79         -          Pfam-B_1738          PB001738         0.7    2.2  42.7      0.86    1.9  42.7   1.0   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_116        -          Pfam-B_1834          PB001834        0.12    4.2  33.2      0.15    3.9  33.2   1.2   1   0   0   1   1   1   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_79         -          Pfam-B_1834          PB001834         2.9   -0.3  44.8       3.7   -0.6  44.8   1.1   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_79         -          Pfam-B_1914          PB001914           7   -1.8  45.9       7.9   -2.0  45.9   1.0   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_79         -          Pfam-B_2016          PB002016         3.4   -1.5  46.2       4.2   -1.8  46.2   1.0   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_79         -          Pfam-B_2072          PB002072        0.57    2.3  43.7      0.67    2.1  43.7   1.1   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_116        -          Pfam-B_2091          PB002091       0.044    5.4  30.1     0.053    5.2  30.1   1.0   1   0   0   1   1   1   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_116        -          Pfam-B_2135          PB002135        0.18    5.4  11.7     0.041    7.6   3.3   2.1   2   0   0   2   2   2   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_133        -          Pfam-B_2175          PB002175      0.0013   12.9   0.1    0.0018   12.5   0.1   1.2   1   0   0   1   1   1   1 # 101225 # 101707 # 1 # partial=00
+phage_raw_79         -          Pfam-B_2240          PB002240         2.8    0.4  47.3         4   -0.1  47.3   1.3   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_142        -          Pfam-B_2462          PB002462      0.0037   10.1   1.4    0.0034   10.2   0.3   1.4   2   0   0   2   2   2   1 # 107284 # 108039 # 1 # partial=00
+phage_raw_72         -          Pfam-B_2504          PB002504     4.3e-10   32.9   0.1   4.6e-10   32.9   0.1   1.0   1   0   0   1   1   1   1 # 38709 # 38882 # 1 # partial=00
+phage_raw_79         -          Pfam-B_2588          PB002588         4.1   -0.3  39.5       4.9   -0.6  39.5   1.1   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_15         -          Pfam-B_2771          PB002771      0.0043    9.4   2.2    0.0048    9.2   2.2   1.0   1   0   0   1   1   1   1 # 5390 # 5824 # -1 # partial=00
+phage_raw_79         -          Pfam-B_2959          PB002959         2.6    1.0  27.9       3.4    0.6  27.9   1.2   1   0   0   1   1   1   0 # 44098 # 45048 # 1 # partial=00
+phage_raw_116        -          Pfam-B_3163          PB003163        0.23    4.6  26.0      0.31    4.2  26.0   1.1   1   0   0   1   1   1   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_116        -          Pfam-B_3169          PB003169        0.53    2.7  23.4      0.75    2.2  23.4   1.2   1   0   0   1   1   1   0 # 86385 # 88304 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/15.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/15.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/15.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:36:12 2026
+# [ok]

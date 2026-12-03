@@ -1,0 +1,2 @@
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR676/009/SRR6764339/SRR6764339_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR676/009/SRR6764339/SRR6764339_2.fastq.gz

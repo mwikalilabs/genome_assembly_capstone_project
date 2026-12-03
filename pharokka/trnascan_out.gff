@@ -1,0 +1,7 @@
+##gff-version 3
+phage	tRNAscan-SE	tRNA	9995	10066	61.2	-	.	ID=phage.trna3;Name=phage.tRNA3-MetCAT;isotype=Met;anticodon=CAT;gene_biotype=tRNA;
+phage	tRNAscan-SE	exon	9995	10066	.	-	.	ID=phage.trna3.exon1;Parent=phage.trna3;
+phage	tRNAscan-SE	tRNA	31692	31764	67.8	-	.	ID=phage.trna2;Name=phage.tRNA2-PheGAA;isotype=Phe;anticodon=GAA;gene_biotype=tRNA;
+phage	tRNAscan-SE	exon	31692	31764	.	-	.	ID=phage.trna2.exon1;Parent=phage.trna2;
+phage	tRNAscan-SE	tRNA	31771	31844	58.8	-	.	ID=phage.trna1;Name=phage.tRNA1-AspGTC;isotype=Asp;anticodon=GTC;gene_biotype=tRNA;
+phage	tRNAscan-SE	exon	31771	31844	.	-	.	ID=phage.trna1.exon1;Parent=phage.trna1;

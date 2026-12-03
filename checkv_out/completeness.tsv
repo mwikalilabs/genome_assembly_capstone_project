@@ -1,0 +1,2 @@
+contig_id	contig_length	viral_length	aai_expected_length	aai_completeness	aai_confidence	aai_error	aai_num_hits	aai_top_hit	aai_id	aai_af	hmm_completeness_lower	hmm_completeness_upper	hmm_num_hits	kmer_freq
+phage_raw	141458	NA	141638.6230457685	99.87247613547461	high	0.840573760550598	31	CheckV-050296	100.0	99.27	92.6026588511582	99.98689962310819	185	1.0

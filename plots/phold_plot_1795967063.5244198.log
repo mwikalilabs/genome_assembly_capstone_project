@@ -1,0 +1,25 @@
+2026-11-29 18:44:23.549 +03:00 | INFO     | phold.utils.util:begin_phold:149 - phold: annotating phage genomes with protein structures
+2026-11-29 18:44:23.550 +03:00 | INFO     | phold.utils.util:begin_phold:151 - You are using phold version 1.2.6
+2026-11-29 18:44:23.550 +03:00 | INFO     | phold.utils.util:begin_phold:152 - Repository homepage is https://github.com/gbouras13/phold
+2026-11-29 18:44:23.551 +03:00 | INFO     | phold.utils.util:begin_phold:153 - You are running phold plot
+2026-11-29 18:44:23.551 +03:00 | INFO     | phold.utils.util:begin_phold:154 - Listing parameters
+2026-11-29 18:44:23.551 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --input phold/phold.gbk
+2026-11-29 18:44:23.551 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --output plots
+2026-11-29 18:44:23.552 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --force True
+2026-11-29 18:44:23.552 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --prefix phold
+2026-11-29 18:44:23.552 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --all False
+2026-11-29 18:44:23.552 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --plot_title None
+2026-11-29 18:44:23.553 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --label_hypotheticals False
+2026-11-29 18:44:23.553 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --remove_other_features_labels False
+2026-11-29 18:44:23.553 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --title_size 20.0
+2026-11-29 18:44:23.553 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --label_size 8
+2026-11-29 18:44:23.553 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --interval 5000
+2026-11-29 18:44:23.554 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --truncate 20
+2026-11-29 18:44:23.554 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --dpi 600
+2026-11-29 18:44:23.554 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --annotations 1.0
+2026-11-29 18:44:23.554 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --label_ids None
+2026-11-29 18:44:23.555 +03:00 | INFO     | phold.io.handle_genbank:get_genbank:92 - Checking if input phold/phold.gbk is a Genbank format file
+2026-11-29 18:44:23.555 +03:00 | INFO     | phold.io.handle_genbank:get_genbank:93 - If so, also detecting the likely input style out of Pharokka, Bakta and NCBI Refseq style.
+2026-11-29 18:44:23.590 +03:00 | INFO     | phold.io.handle_genbank:parse_records:133 - Detected Pharokka style input Genbank. Using ID qualifier from Pharokka as the CDS IDs for Phold.
+2026-11-29 18:44:23.591 +03:00 | INFO     | phold.utils.validation:validate_input:62 - Successfully parsed input phold/phold.gbk as a Pharokka style Genbank file.
+2026-11-29 18:44:23.617 +03:00 | INFO     | phold:plot:1656 - Plotting phage

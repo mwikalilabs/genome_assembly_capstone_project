@@ -1,0 +1,1 @@
+Command line: mmseqs createdb pharokka/phanotate_aas_tmp.fasta pharokka/CARD_target_dir/target_seqs

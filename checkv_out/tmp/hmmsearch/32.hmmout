@@ -1,0 +1,32 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_35         -          K09779               -            0.00039   13.9   1.8   0.00042   13.8   1.8   1.1   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_35         -          K09790               -             0.0001   15.6   0.0   0.00011   15.5   0.0   1.2   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_183        -          K09813               -               0.69    2.7  10.5      0.79    2.5  10.5   1.1   1   0   0   1   1   1   0 # 125499 # 125678 # 1 # partial=00
+phage_raw_198        -          K09860               -             0.0018   11.6   0.0    0.0018   11.6   0.0   1.1   1   0   0   1   1   1   1 # 132204 # 132515 # 1 # partial=00
+phage_raw_37         -          K09882               -            1.3e-40  133.8   0.1   2.1e-40  133.0   0.1   1.3   1   1   0   1   1   1   1 # 16069 # 17187 # -1 # partial=00
+phage_raw_35         -          K09928               -            0.00033   14.1   0.0   0.00039   13.8   0.0   1.0   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_172        -          K09940               -            0.00027   14.1   0.3   0.00035   13.7   0.3   1.1   1   0   0   1   1   1   1 # 121982 # 122383 # 1 # partial=00
+phage_raw_164        -          K09940               -              0.023    7.7   5.7     0.026    7.6   5.7   1.0   1   0   0   1   1   1   0 # 119020 # 119202 # 1 # partial=00
+phage_raw_144        -          K09940               -                4.5    0.3  15.2      0.22    4.6   9.5   1.7   1   1   1   2   2   2   0 # 109296 # 109664 # 1 # partial=00
+phage_raw_144        -          K10012               -            0.00028   13.9   1.5    0.0003   13.8   1.5   1.1   1   0   0   1   1   1   1 # 109296 # 109664 # 1 # partial=00
+phage_raw_110        -          K10843               -            4.6e-13   42.0   0.1   1.8e-12   40.1   0.1   1.7   2   0   0   2   2   2   1 # 79680 # 81428 # 1 # partial=00
+phage_raw_114        -          K10865               -            2.4e-07   23.4   3.9   0.00044   12.6   0.2   3.0   2   1   1   3   3   3   3 # 84980 # 86008 # 1 # partial=00
+phage_raw_143        -          K10865               -               0.54    2.4  15.9     0.012    7.8   0.8   2.4   2   1   1   3   3   3   0 # 108032 # 109282 # 1 # partial=00
+phage_raw_135        -          K10879               -             0.0002   14.4   0.0   0.00032   13.7   0.0   1.3   1   0   0   1   1   1   1 # 103125 # 104381 # 1 # partial=00
+phage_raw_110        -          K10896               -            1.8e-05   16.8   0.1   1.8e-05   16.8   0.1   2.8   1   1   1   3   3   3   2 # 79680 # 81428 # 1 # partial=00
+phage_raw_112        -          K10957               -             0.0001   15.3   0.0    0.0001   15.3   0.0   2.2   3   0   0   3   3   3   1 # 83046 # 84488 # 1 # partial=00
+phage_raw_135        -          K10957               -            0.00017   14.6   0.0   0.00036   13.5   0.0   1.5   1   0   0   1   1   1   1 # 103125 # 104381 # 1 # partial=00
+phage_raw_110        -          K11592               -            2.2e-16   52.5   0.0   1.8e-08   26.3   0.0   2.7   1   1   1   2   2   2   2 # 79680 # 81428 # 1 # partial=00
+phage_raw_35         -          K11622               -            0.00027   14.3   0.1   0.00029   14.2   0.1   1.0   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/32.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/32.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/32.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:36:12 2026
+# [ok]

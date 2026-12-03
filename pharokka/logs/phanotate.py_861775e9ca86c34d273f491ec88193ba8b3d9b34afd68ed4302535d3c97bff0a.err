@@ -1,0 +1,1 @@
+Command line: phanotate.py -f tabular -o pharokka/phanotate_out.txt phage.fasta

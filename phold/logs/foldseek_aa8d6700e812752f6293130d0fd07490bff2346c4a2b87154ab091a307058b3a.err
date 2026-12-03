@@ -1,0 +1,1 @@
+Command line: foldseek tsv2db phold/foldseek_db/header.tsv phold/foldseek_db/phold_h --output-dbtype 12

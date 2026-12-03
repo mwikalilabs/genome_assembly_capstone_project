@@ -1,0 +1,17 @@
+Description	Count	Contig
+CDS	252	phage
+connector	1	phage
+DNA, RNA and nucleotide metabolism	31	phage
+head and packaging	20	phage
+integration and excision	0	phage
+lysis	3	phage
+moron, auxiliary metabolic gene and host takeover	13	phage
+other	22	phage
+tail	14	phage
+transcription regulation	4	phage
+unknown function	144	phage
+VFDB_Virulence_Factors	0	phage
+CARD_AMR	0	phage
+ACR_anti_crispr	0	phage
+Defensefinder	0	phage
+Netflax	0	phage

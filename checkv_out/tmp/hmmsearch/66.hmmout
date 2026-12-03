@@ -1,0 +1,19 @@
+#                                                                                                    --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name                                                accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ----------                                      -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_7          -          3300000174@SI60aug11_200mDRAFT_c1000003@SI60aug11_200mDRAFT_1000003135 -            0.00021   14.8   0.1   0.00021   14.8   0.1   1.1   1   0   0   1   1   1   1 # 2358 # 2522 # 1 # partial=00
+phage_raw_105        -          3300000228@TB_PC08_66DRAFT_10000038@TB_PC08_66DRAFT_1000003847 -            2.6e-41  134.9   6.5     9e-36  116.5   1.2   2.4   2   1   0   2   2   2   2 # 72229 # 75687 # 1 # partial=00
+phage_raw_219        -          3300000439@TBL_comb48_EPIDRAFT_1000001@TBL_comb48_EPIDRAFT_1000001111 -              1e-40  131.4   2.0   1.1e-40  131.2   2.0   1.0   1   0   0   1   1   1   1 # 140310 # 140597 # 1 # partial=00
+phage_raw_35         -          3300000439@TBL_comb48_EPIDRAFT_1000001@TBL_comb48_EPIDRAFT_1000001301 -               0.55    4.4  11.8         1    3.6  11.8   1.4   1   1   0   1   1   1   0 # 14937 # 15212 # -1 # partial=00
+phage_raw_35         -          3300001347@JGI20156J14371_10000996@JGI20156J14371_1000099611 -              0.031    8.1   8.5    0.0034   11.1   2.9   2.0   2   0   0   2   2   2   0 # 14937 # 15212 # -1 # partial=00
+phage_raw_35         -          3300001348@JGI20154J14316_10000124@JGI20154J14316_1000012462 -            6.3e-06   20.1   1.5   7.7e-06   19.8   1.5   1.3   1   1   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/66.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/66.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/66.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:36:01 2026
+# [ok]

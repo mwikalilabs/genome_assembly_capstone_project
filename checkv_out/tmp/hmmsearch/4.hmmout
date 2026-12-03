@@ -1,0 +1,29 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_144        -          DUF2070              PF09843.9      0.016    7.2   7.4     0.019    7.0   7.4   1.0   1   0   0   1   1   1   0 # 109296 # 109664 # 1 # partial=00
+phage_raw_17         -          DUF2070              PF09843.9      0.032    6.2  10.5     0.036    6.1  10.5   1.1   1   0   0   1   1   1   0 # 6263 # 6745 # -1 # partial=00
+phage_raw_174        -          DUF2207              PF09972.9     0.0041    9.7   3.0    0.0036    9.8   3.0   1.0   1   0   0   1   1   1   1 # 122695 # 122982 # 1 # partial=00
+phage_raw_144        -          DUF2207              PF09972.9       0.15    4.5  10.3       0.8    2.1  10.3   1.8   1   1   0   1   1   1   0 # 109296 # 109664 # 1 # partial=00
+phage_raw_49         -          DUF2207              PF09972.9       0.15    4.5   7.9      0.16    4.4   7.9   1.0   1   0   0   1   1   1   0 # 23541 # 23765 # -1 # partial=00
+phage_raw_164        -          DUF2207              PF09972.9        0.2    4.1   8.6       0.2    4.1   8.6   1.0   1   0   0   1   1   1   0 # 119020 # 119202 # 1 # partial=00
+phage_raw_161        -          DUF2207              PF09972.9        1.6    1.1  12.6       1.9    0.9  12.6   1.0   1   0   0   1   1   1   0 # 118247 # 118495 # 1 # partial=00
+phage_raw_183        -          DUF2207              PF09972.9        3.6   -0.1  11.9       3.6   -0.1  11.9   1.0   1   0   0   1   1   1   0 # 125499 # 125678 # 1 # partial=00
+phage_raw_37         -          DUF2294              PF10057.9    0.00027   14.9   1.5     0.028    8.4   0.0   2.9   3   0   0   3   3   3   2 # 16069 # 17187 # -1 # partial=00
+phage_raw_167        -          DUF2304              PF10066.9    0.00051   14.1   0.2   0.00051   14.1   0.2   2.1   1   1   1   2   2   2   1 # 119943 # 120221 # 1 # partial=00
+phage_raw_144        -          DUF2304              PF10066.9     0.0031   11.6  10.2     0.011    9.8   3.3   2.1   2   0   0   2   2   2   2 # 109296 # 109664 # 1 # partial=00
+phage_raw_202        -          DUF2508              PF10704.9    0.00058   13.9   0.3   0.00095   13.2   0.2   1.5   1   1   0   1   1   1   1 # 133207 # 133521 # 1 # partial=00
+phage_raw_101        -          DUF2634              PF10934.8      3e-12   40.4   0.0   5.8e-12   39.5   0.0   1.4   1   0   0   1   1   1   1 # 66731 # 67435 # 1 # partial=00
+phage_raw_49         -          DUF2721              PF11026.8    0.00015   15.4   6.5   0.00018   15.2   6.5   1.1   1   0   0   1   1   1   1 # 23541 # 23765 # -1 # partial=00
+phage_raw_46         -          DUF2721              PF11026.8        1.9    2.2  18.0    0.0048   10.6   4.0   2.7   1   1   2   3   3   3   0 # 21488 # 22066 # -1 # partial=00
+phage_raw_130        -          DUF2797              PF10977.8      0.005   10.5   8.8   0.00053   13.7   3.8   1.8   2   0   0   2   2   2   1 # 97919 # 98431 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/4.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/4.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/4.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:35:59 2026
+# [ok]

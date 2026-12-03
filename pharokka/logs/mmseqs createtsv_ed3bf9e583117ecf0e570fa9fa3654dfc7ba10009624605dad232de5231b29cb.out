@@ -1,0 +1,14 @@
+createtsv /home/mwikalilabs/phage_db/pharokka/vfdb pharokka/VFDB_target_dir/target_seqs pharokka/VFDB/results_mmseqs pharokka/vfdb_results.tsv --full-header --threads 4 
+
+MMseqs Version:                 	18.8cc5c
+First sequence as representative	false
+Target column                   	1
+Add full header                 	true
+Sequence source                 	0
+Database output                 	false
+Threads                         	4
+Compressed                      	0
+Verbosity                       	3
+
+Time for merging to vfdb_results.tsv: 0h 0m 0s 1ms
+Time for processing: 0h 0m 0s 13ms

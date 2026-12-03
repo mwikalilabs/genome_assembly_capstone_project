@@ -1,0 +1,1 @@
+hmmsearch --noali -o /dev/null -E 10 --tblout checkv_out/tmp/hmmsearch/28.hmmout --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/28.hmm checkv_out/tmp/proteins.faa 2> checkv_out/tmp/hmmsearch/28.hmmout.log 

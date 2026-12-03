@@ -1,0 +1,10 @@
+tsv2db phold/foldseek_db/3di.tsv phold/foldseek_db/phold_ss --output-dbtype 0 
+
+MMseqs Version:           	10.941cd33
+Output database type      	0
+Compressed                	0
+Verbosity                 	3
+
+Output database type: Aminoacid
+Time for merging to phold_ss: 0h 0m 0s 2ms
+Time for processing: 0h 0m 0s 10ms

@@ -1,0 +1,1 @@
+Command line: mmseqs search --min-seq-id 0.8 -c 0.4 /home/mwikalilabs/phage_db/pharokka/vfdb pharokka/VFDB_target_dir/target_seqs pharokka/VFDB/results_mmseqs pharokka/VFDB_dir/ -s 8.5 --threads 4

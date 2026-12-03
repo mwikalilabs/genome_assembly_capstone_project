@@ -1,0 +1,7 @@
+Status: Running Infernal analysis
+Sequence		tRNA  	Bounds	tRNA	Anti	Intron Bounds	Inf	      
+Name    	tRNA #	Begin 	End   	Type	Codon	Begin	End	Score	Note
+--------	------	----- 	------	----	-----	-----	----	------	------
+phage   	1	31844 	31771 	Asp	GTC	0	0	58.8	
+phage   	2	31764 	31692 	Phe	GAA	0	0	67.8	
+phage   	3	10066 	9995  	Met	CAT	0	0	61.2	

@@ -1,0 +1,1 @@
+Command line: mmseqs search -e 1E-05 /home/mwikalilabs/phage_db/pharokka/phrogs_profile_db pharokka/target_dir/target_seqs pharokka/mmseqs/results_mmseqs pharokka/tmp_dir/ -s 8.5 --threads 4

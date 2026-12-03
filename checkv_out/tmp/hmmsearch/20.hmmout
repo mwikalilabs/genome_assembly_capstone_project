@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_191        -          TIGR00201            TIGR00201    0.00035   14.2   0.0   0.00072   13.2   0.0   1.5   1   0   0   1   1   1   1 # 128116 # 129024 # 1 # partial=00
+phage_raw_10         -          TIGR00293            TIGR00293    2.9e-05   17.9   3.0   3.6e-05   17.6   3.0   1.1   1   0   0   1   1   1   1 # 3618 # 3791 # 1 # partial=00
+phage_raw_65         -          TIGR00293            TIGR00293     0.0044   10.9   9.5     0.061    7.2   9.5   2.1   1   1   0   1   1   1   1 # 33916 # 34248 # -1 # partial=00
+phage_raw_174        -          TIGR00400            TIGR00400     0.0027   10.2   3.1    0.0031   10.0   3.1   1.0   1   0   0   1   1   1   1 # 122695 # 122982 # 1 # partial=00
+phage_raw_47         -          TIGR00501            TIGR00501    0.00093   12.5   0.6     0.015    8.5   0.1   2.0   1   1   1   2   2   2   2 # 22059 # 22652 # -1 # partial=00
+phage_raw_128        -          TIGR00987            TIGR00987    0.00076   13.6   0.1    0.0009   13.4   0.1   1.0   1   0   0   1   1   1   1 # 96500 # 96805 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/20.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/20.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/20.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:35:59 2026
+# [ok]

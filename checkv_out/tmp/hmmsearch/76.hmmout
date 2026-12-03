@@ -1,0 +1,30 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_52         -          FAM000264            -            3.1e-05   17.8   1.0   0.00016   15.5   1.0   2.1   1   1   0   1   1   1   1 # 25256 # 25681 # -1 # partial=00
+phage_raw_126        -          FAM000281            -            0.00026   14.5   0.4    0.0004   13.9   0.4   1.3   1   1   0   1   1   1   1 # 95367 # 95687 # 1 # partial=00
+phage_raw_126        -          FAM000293            -            2.6e-05   17.9   0.1   2.8e-05   17.8   0.1   1.1   1   0   0   1   1   1   1 # 95367 # 95687 # 1 # partial=00
+phage_raw_175        -          FAM000298            -            0.00021   14.9   3.5   0.00023   14.8   3.5   1.1   1   0   0   1   1   1   1 # 122993 # 123109 # 1 # partial=00
+phage_raw_46         -          FAM000396            -                9.5   -2.4  11.6        10   -2.5  11.6   1.0   1   0   0   1   1   1   0 # 21488 # 22066 # -1 # partial=00
+phage_raw_130        -          FAM000619            -                1.4    2.9  20.2    0.0035   11.3   1.1   4.0   3   2   1   4   4   4   0 # 97919 # 98431 # 1 # partial=00
+phage_raw_124        -          FAM000700            -            7.5e-12   38.6   0.3   1.3e-11   37.9   0.3   1.3   1   0   0   1   1   1   1 # 93987 # 95036 # 1 # partial=00
+phage_raw_37         -          FAM000803            -             0.0016   12.0   3.3    0.0052   10.4   0.2   2.4   2   1   0   2   2   2   1 # 16069 # 17187 # -1 # partial=00
+phage_raw_98         -          FAM000811            -            0.00068   13.5  16.8    0.0028   11.5   0.5   3.4   3   1   1   4   4   4   2 # 62763 # 65309 # 1 # partial=00
+phage_raw_95         -          FAM000811            -              0.016    9.1  13.7      0.18    5.6  10.2   2.9   2   1   0   2   2   2   0 # 55299 # 59357 # 1 # partial=00
+phage_raw_116        -          FAM000811            -               0.19    5.6  27.2     0.089    6.6   6.9   3.9   2   1   0   3   3   3   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_124        -          FAM001143            -            1.9e-16   53.7   0.3   3.8e-16   52.8   0.3   1.4   1   1   0   1   1   1   1 # 93987 # 95036 # 1 # partial=00
+phage_raw_98         -          FAM001622            -            3.4e-05   17.1   5.9   0.00011   15.4   6.0   1.8   1   1   0   1   1   1   1 # 62763 # 65309 # 1 # partial=00
+phage_raw_65         -          FAM001622            -             0.0013   11.9   1.4    0.0014   11.8   1.4   1.1   1   0   0   1   1   1   1 # 33916 # 34248 # -1 # partial=00
+phage_raw_37         -          FAM001681            -            0.00071   12.0   0.0    0.0012   11.2   0.0   1.4   1   0   0   1   1   1   1 # 16069 # 17187 # -1 # partial=00
+phage_raw_112        -          FAM001718            -             0.0018   12.0   1.1    0.0043   10.8   1.1   1.6   1   0   0   1   1   1   1 # 83046 # 84488 # 1 # partial=00
+phage_raw_123        -          FAM001822            -            6.2e-07   21.6   0.0   1.3e-05   17.3   0.0   2.5   2   2   0   2   2   2   2 # 91859 # 93973 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/76.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/76.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/76.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:36:03 2026
+# [ok]

@@ -1,0 +1,30 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name             accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ----------   -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_1          -          YP_007005498@NC_019511 -            5.7e-33  106.7   7.5   6.4e-33  106.6   7.5   1.0   1   0   0   1   1   1   1 # 3 # 185 # 1 # partial=10
+phage_raw_221        -          YP_007005498@NC_019511 -            1.1e-19   64.3   4.3   1.1e-19   64.2   4.3   1.0   1   0   0   1   1   1   1 # 141358 # 141456 # 1 # partial=01
+phage_raw_127        -          YP_007005566@NC_019511 -            6.3e-86  281.6  10.2     7e-86  281.4  10.2   1.0   1   0   0   1   1   1   1 # 95894 # 96490 # 1 # partial=00
+phage_raw_119        -          YP_007005575@NC_019511 -            6.9e-56  180.9  11.0   7.4e-56  180.8  11.0   1.0   1   0   0   1   1   1   1 # 90050 # 90388 # 1 # partial=00
+phage_raw_71         -          YP_007005630@NC_019511 -            5.9e-81  265.8  10.9   6.8e-81  265.6  10.9   1.0   1   0   0   1   1   1   1 # 37901 # 38722 # 1 # partial=00
+phage_raw_215        -          YP_007112865@NC_019726 -            9.7e-54  173.1   2.2   1.1e-53  173.0   2.2   1.0   1   0   0   1   1   1   1 # 138341 # 138580 # 1 # partial=00
+phage_raw_178        -          YP_007112865@NC_019726 -            0.00099   12.8   0.0    0.0016   12.2   0.0   1.3   1   0   0   1   1   1   1 # 123743 # 124150 # 1 # partial=00
+phage_raw_92         -          YP_007348745@NC_020080 -            0.00033   14.4   0.5   0.00045   14.0   0.5   1.3   1   0   0   1   1   1   1 # 53765 # 54076 # 1 # partial=00
+phage_raw_93         -          YP_007349187@NC_020081 -            5.3e-57  185.7   6.7   5.8e-57  185.5   6.7   1.0   1   0   0   1   1   1   1 # 54208 # 54666 # 1 # partial=00
+phage_raw_85         -          YP_007349194@NC_020081 -           3.3e-105  345.1   8.2  3.8e-105  345.0   8.2   1.0   1   0   0   1   1   1   1 # 49395 # 50231 # 1 # partial=00
+phage_raw_35         -          YP_007354475@NC_020104 -            0.00013   14.9   3.5   0.00017   14.6   3.5   1.2   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_66         -          YP_007676902@NC_020873 -            3.8e-44  143.0   4.0   4.1e-44  142.9   4.0   1.0   1   0   0   1   1   1   1 # 34261 # 34587 # -1 # partial=00
+phage_raw_69         -          YP_007676907@NC_020873 -            5.5e-43  140.5  11.6   6.1e-43  140.3  11.6   1.0   1   0   0   1   1   1   1 # 35666 # 36076 # 1 # partial=00
+phage_raw_35         -          YP_007676976@NC_020873 -            0.00016   15.5   2.0   0.00017   15.4   2.0   1.0   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_138        -          YP_007677060@NC_020873 -            6.9e-65  211.7   5.3   8.4e-65  211.4   5.3   1.1   1   0   0   1   1   1   1 # 105515 # 106147 # 1 # partial=00
+phage_raw_129        -          YP_008050837@NC_021297 -             0.0011   13.0   0.2    0.0017   12.3   0.2   1.3   1   0   0   1   1   1   1 # 96881 # 97753 # 1 # partial=00
+phage_raw_5          -          YP_008060107@NC_021336 -            0.00076   13.2   0.1   0.00091   12.9   0.1   1.1   1   0   0   1   1   1   1 # 1876 # 2097 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/73.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/73.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/73.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:36:16 2026
+# [ok]

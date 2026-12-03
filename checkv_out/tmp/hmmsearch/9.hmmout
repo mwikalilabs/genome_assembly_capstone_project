@@ -1,0 +1,20 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_114        -          Metallophos_2        PF12850.7    2.7e-12   41.0   0.0   2.6e-11   37.8   0.0   2.2   1   1   0   1   1   1   1 # 84980 # 86008 # 1 # partial=00
+phage_raw_180        -          Metallophos_2        PF12850.7    8.2e-09   29.7   0.5   2.5e-08   28.1   0.5   1.8   1   1   0   1   1   1   1 # 124388 # 124915 # 1 # partial=00
+phage_raw_22         -          Metallophos_2        PF12850.7      1e-08   29.3   0.6     3e-08   27.8   0.6   1.7   1   1   0   1   1   1   1 # 8634 # 9341 # -1 # partial=00
+phage_raw_150        -          MgtE_N               PF03448.17    0.0027   12.1   6.1     0.041    8.4   0.4   2.9   2   1   0   2   2   2   2 # 112981 # 113712 # 1 # partial=00
+phage_raw_10         -          MobC                 PF05713.11   0.00043   14.6   0.9    0.0012   13.2   0.9   1.8   1   1   0   1   1   1   1 # 3618 # 3791 # 1 # partial=00
+phage_raw_121        -          MTES_1575            PF18741.1    0.00089   13.3   0.0      0.01    9.9   0.0   2.2   2   0   0   2   2   2   1 # 90827 # 91435 # 1 # partial=00
+phage_raw_129        -          NUMOD4               PF07463.11    0.0015   12.6   0.8     0.014    9.5   0.0   2.7   3   0   0   3   3   3   1 # 96881 # 97753 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/9.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/9.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/9.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:35:47 2026
+# [ok]

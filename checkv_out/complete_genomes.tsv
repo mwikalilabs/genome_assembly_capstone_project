@@ -1,0 +1,2 @@
+contig_id	contig_length	kmer_freq	prediction_type	confidence_level	confidence_reason	repeat_length	repeat_count	repeat_n_freq	repeat_mode_base_freq	repeat_seq
+phage_raw	141458	1.0	DTR	high	AAI-based completeness > 90%	127	2	0.0	0.4566929133858268	GTATACCAACAAGGGAGGCAATACAAATGCTAAAATTCAAATGGAAAAACAAAACAATCAAATCAACTCAAAAAACGGATAACATTCTATTACTTATTATAGGTGGTTTAGTTGCAACAATCACACC

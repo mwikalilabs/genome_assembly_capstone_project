@@ -1,0 +1,17 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_68         -          ORF11CD3             PF10549.9     0.0012   12.8   0.0    0.0031   11.5   0.0   1.7   1   1   0   1   1   1   1 # 35391 # 35669 # 1 # partial=00
+phage_raw_35         -          Peptidase_S49_N      PF08496.10   6.3e-06   20.1   4.2   7.2e-06   19.9   4.2   1.0   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+phage_raw_74         -          Peptidase_S49_N      PF08496.10   0.00031   14.6   7.6   0.00057   13.8   7.6   1.3   1   0   0   1   1   1   1 # 39400 # 40602 # 1 # partial=00
+phage_raw_95         -          Phage_lysozyme2      PF18013.1    4.3e-34  111.4   7.7   4.3e-34  111.4   7.7   4.4   6   0   0   6   6   6   1 # 55299 # 59357 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/10.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/10.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/10.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:36:05 2026
+# [ok]

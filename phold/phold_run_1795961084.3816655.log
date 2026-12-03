@@ -1,0 +1,62 @@
+2026-11-29 17:04:44.436 +03:00 | INFO     | phold.utils.util:begin_phold:149 - phold: annotating phage genomes with protein structures
+2026-11-29 17:04:44.437 +03:00 | INFO     | phold.utils.util:begin_phold:151 - You are using phold version 1.2.6
+2026-11-29 17:04:44.437 +03:00 | INFO     | phold.utils.util:begin_phold:152 - Repository homepage is https://github.com/gbouras13/phold
+2026-11-29 17:04:44.438 +03:00 | INFO     | phold.utils.util:begin_phold:153 - You are running phold run
+2026-11-29 17:04:44.439 +03:00 | INFO     | phold.utils.util:begin_phold:154 - Listing parameters
+2026-11-29 17:04:44.440 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --input pharokka/phage.gbk
+2026-11-29 17:04:44.440 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --output phold
+2026-11-29 17:04:44.441 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --threads 4
+2026-11-29 17:04:44.442 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --force False
+2026-11-29 17:04:44.442 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --prefix phold
+2026-11-29 17:04:44.443 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --evalue 0.001
+2026-11-29 17:04:44.444 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --database None
+2026-11-29 17:04:44.444 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --autotune False
+2026-11-29 17:04:44.445 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --batch_size 1
+2026-11-29 17:04:44.446 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --sensitivity 9.5
+2026-11-29 17:04:44.448 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --keep_tmp_files False
+2026-11-29 17:04:44.449 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --cpu False
+2026-11-29 17:04:44.450 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --gpus None
+2026-11-29 17:04:44.451 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --omit_probs False
+2026-11-29 17:04:44.452 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --card_vfdb_evalue 1e-10
+2026-11-29 17:04:44.452 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --separate False
+2026-11-29 17:04:44.453 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --max_seqs 1000
+2026-11-29 17:04:44.454 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --save_per_residue_embeddings False
+2026-11-29 17:04:44.455 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --save_per_protein_embeddings False
+2026-11-29 17:04:44.455 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --ultra_sensitive False
+2026-11-29 17:04:44.456 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --mask_threshold 25.0
+2026-11-29 17:04:44.457 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --extra_foldseek_params None
+2026-11-29 17:04:44.457 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --custom_db None
+2026-11-29 17:04:44.458 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --foldseek_gpu False
+2026-11-29 17:04:44.458 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --hyps False
+2026-11-29 17:04:44.459 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --finetune False
+2026-11-29 17:04:44.460 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --vanilla False
+2026-11-29 17:04:44.460 +03:00 | INFO     | phold.utils.util:begin_phold:156 - Parameter: --restart False
+2026-11-29 17:04:45.930 +03:00 | INFO     | phold.utils.validation:check_dependencies:180 - Foldseek v10.941cd33 detected (matches expected v10.x).
+2026-11-29 17:04:45.931 +03:00 | INFO     | phold.databases.db:validate_db:724 - Checking Phold database installation in /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database
+2026-11-29 17:04:45.937 +03:00 | INFO     | phold.databases.db:validate_db:727 - All Phold databases files are present
+2026-11-29 17:04:45.938 +03:00 | INFO     | phold.io.handle_genbank:get_genbank:92 - Checking if input pharokka/phage.gbk is a Genbank format file
+2026-11-29 17:04:45.939 +03:00 | INFO     | phold.io.handle_genbank:get_genbank:93 - If so, also detecting the likely input style out of Pharokka, Bakta and NCBI Refseq style.
+2026-11-29 17:04:46.030 +03:00 | INFO     | phold.io.handle_genbank:parse_records:133 - Detected Pharokka style input Genbank. Using ID qualifier from Pharokka as the CDS IDs for Phold.
+2026-11-29 17:04:46.031 +03:00 | INFO     | phold.utils.validation:validate_input:62 - Successfully parsed input pharokka/phage.gbk as a Pharokka style Genbank file.
+2026-11-29 17:04:46.032 +03:00 | WARNING  | pholdlib.prostt5.device:parse_gpus:108 - No GPU detected, but --cpu was not specified. Falling back to CPU.
+2026-11-29 17:04:46.033 +03:00 | INFO     | phold.features.predict_3Di:get_embeddings:248 - Beginning ProstT5 predictions on device(s): ['cpu']
+2026-11-29 17:04:46.034 +03:00 | INFO     | phold.features.predict_3Di:get_embeddings:250 - CPU device — forcing full-precision (half-precision disabled).
+2026-11-29 17:04:46.034 +03:00 | INFO     | phold.features.predict_3Di:get_embeddings:255 - Using models in full-precision
+2026-11-29 17:04:46.039 +03:00 | INFO     | pholdlib.prostt5.model:get_T5_model:104 - Using device: cpu
+2026-11-29 17:04:46.040 +03:00 | INFO     | pholdlib.prostt5.model:get_T5_model:106 - Loading T5 from: /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/Rostlab/ProstT5_fp16
+2026-11-29 17:04:46.040 +03:00 | INFO     | pholdlib.prostt5.model:get_T5_model:107 - If /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/Rostlab/ProstT5_fp16 is not found, it will be downloaded
+2026-11-29 17:05:37.581 +03:00 | INFO     | pholdlib.prostt5.model:get_T5_model:164 - Rostlab/ProstT5_fp16 loaded
+2026-11-29 18:14:20.186 +03:00 | INFO     | phold.features.predict_3Di:write_predictions:110 - Finished writing 3Di FASTA to phold/phold_3di.fasta
+2026-11-29 18:14:20.965 +03:00 | INFO     | phold.utils.external_tools:run:59 - Started running foldseek tsv2db phold/foldseek_db/aa.tsv phold/foldseek_db/phold --output-dbtype 0 ...
+2026-11-29 18:14:22.926 +03:00 | INFO     | phold.utils.external_tools:run:66 - Done running foldseek tsv2db phold/foldseek_db/aa.tsv phold/foldseek_db/phold --output-dbtype 0
+2026-11-29 18:14:22.943 +03:00 | INFO     | phold.utils.external_tools:run:59 - Started running foldseek tsv2db phold/foldseek_db/3di.tsv phold/foldseek_db/phold_ss --output-dbtype 0 ...
+2026-11-29 18:14:23.077 +03:00 | INFO     | phold.utils.external_tools:run:66 - Done running foldseek tsv2db phold/foldseek_db/3di.tsv phold/foldseek_db/phold_ss --output-dbtype 0
+2026-11-29 18:14:23.084 +03:00 | INFO     | phold.utils.external_tools:run:59 - Started running foldseek tsv2db phold/foldseek_db/header.tsv phold/foldseek_db/phold_h --output-dbtype 12 ...
+2026-11-29 18:14:23.194 +03:00 | INFO     | phold.utils.external_tools:run:66 - Done running foldseek tsv2db phold/foldseek_db/header.tsv phold/foldseek_db/phold_h --output-dbtype 12
+2026-11-29 18:14:23.212 +03:00 | INFO     | phold.utils.external_tools:run:59 - Started running foldseek search phold/foldseek_db/phold /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/all_phold_structures phold/result_db/result_db phold/temp_db --threads 4 -e 0.001 -s 9.5 --max-seqs 1000 ...
+2026-11-29 18:16:37.196 +03:00 | INFO     | phold.utils.external_tools:run:66 - Done running foldseek search phold/foldseek_db/phold /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/all_phold_structures phold/result_db/result_db phold/temp_db --threads 4 -e 0.001 -s 9.5 --max-seqs 1000
+2026-11-29 18:16:37.221 +03:00 | INFO     | phold.utils.external_tools:run:59 - Started running foldseek convertalis phold/foldseek_db/phold /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/all_phold_structures phold/result_db/result_db phold/foldseek_results.tsv --format-output query,target,bits,fident,evalue,qstart,qend,qlen,tstart,tend,tlen --threads 4 ...
+2026-11-29 18:16:38.125 +03:00 | INFO     | phold.utils.external_tools:run:66 - Done running foldseek convertalis phold/foldseek_db/phold /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/all_phold_structures phold/result_db/result_db phold/foldseek_results.tsv --format-output query,target,bits,fident,evalue,qstart,qend,qlen,tstart,tend,tlen --threads 4
+2026-11-29 18:16:38.146 +03:00 | INFO     | phold.results.topfunction:get_topfunctions:63 - Processing Foldseek output
+2026-11-29 18:16:41.773 +03:00 | INFO     | phold.utils.util:end_phold:178 - phold run has finished
+2026-11-29 18:16:41.774 +03:00 | INFO     | phold.utils.util:end_phold:179 - Elapsed time: 4317.39 seconds

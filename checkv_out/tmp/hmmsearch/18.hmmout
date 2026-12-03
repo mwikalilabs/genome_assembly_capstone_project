@@ -1,0 +1,17 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_137        -          Pfam-B_12008         PB012008     1.3e-07   26.1   0.3     3e-07   25.0   0.1   1.6   1   1   0   1   1   1   1 # 104725 # 105387 # 1 # partial=00
+phage_raw_135        -          Pfam-B_14262         PB014262      0.0024   11.4   0.4    0.0056   10.2   0.4   1.5   1   0   0   1   1   1   1 # 103125 # 104381 # 1 # partial=00
+phage_raw_116        -          Pfam-B_14396         PB014396         7.8   -0.7  21.4     0.062    6.3   3.2   2.2   1   1   0   2   2   2   0 # 86385 # 88304 # 1 # partial=00
+phage_raw_35         -          Pfam-B_15163         PB015163     0.00042   13.2   0.7   0.00043   13.2   0.7   1.0   1   0   0   1   1   1   1 # 14937 # 15212 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/18.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/18.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/18.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:35:56 2026
+# [ok]

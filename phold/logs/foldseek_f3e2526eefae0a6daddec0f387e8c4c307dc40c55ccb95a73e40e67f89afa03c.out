@@ -1,0 +1,18 @@
+convertalis phold/foldseek_db/phold /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/all_phold_structures phold/result_db/result_db phold/foldseek_results.tsv --format-output query,target,bits,fident,evalue,qstart,qend,qlen,tstart,tend,tlen --threads 4 
+
+MMseqs Version:        	10.941cd33
+Substitution matrix    	aa:3di.out,nucl:3di.out
+Alignment format       	0
+Format alignment output	query,target,bits,fident,evalue,qstart,qend,qlen,tstart,tend,tlen
+Gap open cost          	aa:10,nucl:10
+Gap extension cost     	aa:1,nucl:1
+Database output        	false
+Preload mode           	0
+Threads                	4
+Compressed             	0
+Verbosity              	3
+Exact TMscore          	0
+
+[=================================================================] 252 0s 48ms
+Time for merging to foldseek_results.tsv: 0h 0m 0s 16ms
+Time for processing: 0h 0m 0s 793ms

@@ -1,0 +1,22 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_143        -          NP_569771@NC_003387  -            2.2e-05   17.2   0.0   3.5e-05   16.5   0.0   1.3   1   0   0   1   1   1   1 # 108032 # 109282 # 1 # partial=00
+phage_raw_175        -          NP_690701@NC_004166  -              0.001   12.9   2.8     0.001   12.9   2.8   1.0   1   0   0   1   1   1   1 # 122993 # 123109 # 1 # partial=00
+phage_raw_161        -          NP_690701@NC_004166  -               0.82    3.6  12.1     0.078    6.9   4.0   2.1   1   1   1   2   2   2   0 # 118247 # 118495 # 1 # partial=00
+phage_raw_98         -          NP_720285@NC_004348  -            1.2e-05   18.6   0.1   0.00076   12.7   0.0   2.8   2   1   1   3   3   3   2 # 62763 # 65309 # 1 # partial=00
+phage_raw_57         -          NP_795588@NC_004587  -            7.7e-05   16.6   1.2   0.00011   16.1   1.2   1.2   1   0   0   1   1   1   1 # 27086 # 27778 # -1 # partial=00
+phage_raw_103        -          YP_001427236@NC_008724 -             0.0014   12.6   0.1     0.011    9.7   0.0   2.4   2   0   0   2   2   2   1 # 68517 # 71576 # 1 # partial=00
+phage_raw_78         -          YP_001468464@NC_009811 -            5.1e-94  309.2   3.5   5.7e-94  309.1   3.5   1.0   1   0   0   1   1   1   1 # 43306 # 44079 # 1 # partial=00
+phage_raw_80         -          YP_001468464@NC_009811 -              2e-06   20.9   0.2   9.9e-06   18.7   0.0   2.0   2   0   0   2   2   2   1 # 45164 # 46555 # 1 # partial=00
+phage_raw_117        -          YP_001468496@NC_009811 -              5e-64  209.5   6.0   5.5e-64  209.3   6.0   1.0   1   0   0   1   1   1   1 # 88304 # 88900 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/69.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/69.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/69.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:35:59 2026
+# [ok]

@@ -1,0 +1,1 @@
+Command line: mash dist pharokka/input_mash_sketch.msh /home/mwikalilabs/phage_db/pharokka/9Aug2025_genomes.fa.msh -d 0.2 -i

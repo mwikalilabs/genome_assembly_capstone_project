@@ -1,0 +1,18 @@
+phage.trna1 (31844-31771)	Length: 74 bp
+Type: Asp	Anticodon: GTC at 35-37 (31810-31808)	Score: 58.8
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |   
+Seq: GGCTCATTGGTGTAACTGGTtAACACACTGCCCTGTCACGGCAGAGAgTACGAGTTCGAGTCTCGTATGGGTCG
+Str: >>>>>>>..>>>>.........<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<<.
+
+phage.trna2 (31764-31692)	Length: 73 bp
+Type: Phe	Anticodon: GAA at 34-36 (31731-31729)	Score: 67.8
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |  
+Seq: GGTTTCTTAGCTCAGATGGTAGAGCACTAGATTGAAGCTCTAGGTGtCATTGGTTCAAATCCAATAGAAACCA
+Str: >>>>>>>..>>>>........<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<<.
+
+phage.trna3 (10066-9995)	Length: 72 bp
+Type: Met	Anticodon: CAT at 33-35 (10034-10032)	Score: 61.2
+         *    |    *    |    *    |    *    |    *    |    *    |    *    | 
+Seq: GGACTCTTAGCTTAAAGGTAAAGCCAACCGCTCATAACGGTTTGAcTGTAGGTTCGAATCCTGCAGAGTCCA
+Str: >>>>>>>..>>>>.......<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<<.
+

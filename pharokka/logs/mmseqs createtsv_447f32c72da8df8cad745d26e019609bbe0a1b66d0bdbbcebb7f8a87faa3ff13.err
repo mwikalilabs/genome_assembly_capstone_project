@@ -1,0 +1,1 @@
+Command line: mmseqs createtsv /home/mwikalilabs/phage_db/pharokka/CARD pharokka/CARD_target_dir/target_seqs pharokka/CARD/results_mmseqs pharokka/CARD_results.tsv --full-header --threads 4

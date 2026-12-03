@@ -1,0 +1,1 @@
+Command line: foldseek search phold/foldseek_db/phold /home/mwikalilabs/miniforge3/envs/annotation/lib/python3.13/site-packages/phold/database/all_phold_structures phold/result_db/result_db phold/temp_db --threads 4 -e 0.001 -s 9.5 --max-seqs 1000

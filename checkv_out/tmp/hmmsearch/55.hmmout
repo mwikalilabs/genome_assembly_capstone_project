@@ -1,0 +1,44 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+phage_raw_217        -          VOG10824             -            2.4e-55  179.3  15.3   2.6e-55  179.2  15.3   1.0   1   0   0   1   1   1   1 # 139147 # 139485 # -1 # partial=00
+phage_raw_5          -          VOG10825             -            8.6e-55  176.7   5.0   9.4e-55  176.5   5.0   1.0   1   0   0   1   1   1   1 # 1876 # 2097 # 1 # partial=00
+phage_raw_7          -          VOG10827             -            5.7e-43  138.6   4.4   6.2e-43  138.5   4.4   1.0   1   0   0   1   1   1   1 # 2358 # 2522 # 1 # partial=00
+phage_raw_8          -          VOG10828             -              7e-52  167.3   7.1   7.7e-52  167.2   7.1   1.0   1   0   0   1   1   1   1 # 2762 # 2998 # 1 # partial=00
+phage_raw_10         -          VOG10829             -              2e-40  130.7  10.4   2.1e-40  130.6  10.4   1.0   1   0   0   1   1   1   1 # 3618 # 3791 # 1 # partial=00
+phage_raw_142        -          VOG10831             -           2.9e-111  364.3  15.9  3.3e-111  364.2  15.9   1.0   1   0   0   1   1   1   1 # 107284 # 108039 # 1 # partial=00
+phage_raw_155        -          VOG10832             -            7.4e-47  151.3   0.7   8.1e-47  151.1   0.7   1.0   1   0   0   1   1   1   1 # 116024 # 116266 # 1 # partial=00
+phage_raw_156        -          VOG10833             -           6.2e-128  417.5  10.0  6.9e-128  417.4  10.0   1.0   1   0   0   1   1   1   1 # 116271 # 116828 # 1 # partial=00
+phage_raw_157        -          VOG10834             -            2.2e-46  149.5   6.3   2.4e-46  149.4   6.3   1.0   1   0   0   1   1   1   1 # 116864 # 117040 # 1 # partial=00
+phage_raw_158        -          VOG10835             -            9.6e-55  176.7   6.6   1.1e-54  176.5   6.6   1.0   1   0   0   1   1   1   1 # 117030 # 117281 # 1 # partial=00
+phage_raw_159        -          VOG10836             -            7.3e-56  180.3   2.8     8e-56  180.2   2.8   1.0   1   0   0   1   1   1   1 # 117274 # 117507 # 1 # partial=00
+phage_raw_161        -          VOG10838             -              5e-51  165.0  24.2   5.5e-51  164.9  24.2   1.0   1   0   0   1   1   1   1 # 118247 # 118495 # 1 # partial=00
+phage_raw_163        -          VOG10839             -              6e-48  155.1   1.8   6.7e-48  154.9   1.8   1.0   1   0   0   1   1   1   1 # 118676 # 118972 # 1 # partial=00
+phage_raw_164        -          VOG10840             -            6.4e-45  145.0  17.5   6.9e-45  144.9  17.5   1.0   1   0   0   1   1   1   1 # 119020 # 119202 # 1 # partial=00
+phage_raw_165        -          VOG10841             -            6.1e-79  256.0   8.3   6.7e-79  255.8   8.3   1.0   1   0   0   1   1   1   1 # 119215 # 119583 # 1 # partial=00
+phage_raw_167        -          VOG10842             -            9.7e-62  199.2  10.2   1.1e-61  199.0  10.2   1.0   1   0   0   1   1   1   1 # 119943 # 120221 # 1 # partial=00
+phage_raw_168        -          VOG10843             -            3.2e-58  188.2   5.9   3.5e-58  188.1   5.9   1.0   1   0   0   1   1   1   1 # 120291 # 120596 # 1 # partial=00
+phage_raw_169        -          VOG10844             -            6.2e-80  258.9  10.1   6.8e-80  258.7  10.1   1.0   1   0   0   1   1   1   1 # 120611 # 120961 # 1 # partial=00
+phage_raw_171        -          VOG10845             -            4.5e-44  142.1   4.6   4.9e-44  142.0   4.6   1.0   1   0   0   1   1   1   1 # 121576 # 121755 # 1 # partial=00
+phage_raw_177        -          VOG10846             -            3.1e-60  195.2   5.4   3.4e-60  195.1   5.4   1.0   1   0   0   1   1   1   1 # 123438 # 123743 # 1 # partial=00
+phage_raw_213        -          VOG10846             -            1.1e-08   29.0   1.1   1.2e-08   28.8   1.1   1.0   1   0   0   1   1   1   1 # 137688 # 137987 # 1 # partial=00
+phage_raw_178        -          VOG10847             -            1.1e-72  236.3   4.1   1.2e-72  236.1   4.1   1.0   1   0   0   1   1   1   1 # 123743 # 124150 # 1 # partial=00
+phage_raw_190        -          VOG10847             -            1.7e-05   18.5   2.1   2.3e-05   18.1   2.1   1.3   1   0   0   1   1   1   1 # 127811 # 128119 # 1 # partial=00
+phage_raw_179        -          VOG10848             -              8e-58  186.5   6.5   8.7e-58  186.4   6.5   1.0   1   0   0   1   1   1   1 # 124155 # 124391 # 1 # partial=00
+phage_raw_184        -          VOG10851             -            2.2e-60  194.8   4.2   2.4e-60  194.7   4.2   1.0   1   0   0   1   1   1   1 # 125693 # 125956 # 1 # partial=00
+phage_raw_185        -          VOG10852             -            3.2e-66  214.2   1.7   3.5e-66  214.1   1.7   1.0   1   0   0   1   1   1   1 # 125959 # 126276 # 1 # partial=00
+phage_raw_194        -          VOG10855             -            1.6e-56  182.6   6.6   1.7e-56  182.5   6.6   1.0   1   0   0   1   1   1   1 # 130986 # 131231 # 1 # partial=00
+phage_raw_220        -          VOG10859             -            5.5e-48  154.9  10.5     6e-48  154.7  10.5   1.0   1   0   0   1   1   1   1 # 140647 # 140838 # 1 # partial=00
+phage_raw_3          -          VOG10861             -            1.9e-59  193.2   0.3     2e-59  193.1   0.3   1.0   1   0   0   1   1   1   1 # 555 # 878 # 1 # partial=00
+phage_raw_64         -          VOG10894             -             0.0011   12.8   0.0    0.0016   12.3   0.0   1.3   1   0   0   1   1   1   1 # 33694 # 33903 # -1 # partial=00
+phage_raw_25         -          VOG10926             -            1.6e-05   18.7   0.1   1.7e-05   18.6   0.1   1.0   1   0   0   1   1   1   1 # 11117 # 11311 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/55.hmm
+# Target file:     checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout checkv_out/tmp/hmmsearch/55.hmmout --noali -E 10 --cpu 0 /home/mwikalilabs/phage_db/checkv-db-v1.5/hmm_db/checkv_hmms/55.hmm checkv_out/tmp/proteins.faa 
+# Current dir:     /home/mwikalilabs/phage_capstone
+# Date:            Sun Nov 29 14:36:00 2026
+# [ok]
